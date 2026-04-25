@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kazuki Apps - Androidアプリ開発</title>
+  <meta name="description" content="Kazuki Apps が開発・提供するAndroidアプリ一覧です。日常生活をもっと便利にするアプリを開発しています。">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a73e8, #0d47a1);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 12px; }
+    header p { font-size: 1.1rem; opacity: 0.9; }
+
+    .developer-link {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 24px;
+      background: rgba(255,255,255,0.2);
+      color: white;
+      text-decoration: none;
+      border-radius: 24px;
+      font-size: 0.9rem;
+      border: 1px solid rgba(255,255,255,0.4);
+      transition: background 0.2s;
+    }
+
+    .developer-link:hover { background: rgba(255,255,255,0.3); }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #1a73e8;
+      margin-bottom: 24px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e8f0fe;
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .app-card {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .app-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+    .app-icon { font-size: 2.4rem; margin-bottom: 14px; }
+
+    .app-name {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #202124;
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .app-desc {
+      font-size: 0.85rem;
+      color: #5f6368;
+      flex-grow: 1;
+      margin-bottom: 16px;
+    }
+
+    .play-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      background: #1a73e8;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: background 0.2s;
+      align-self: flex-start;
+    }
+
+    .play-btn:hover { background: #1558b0; }
+
+    footer {
+      text-align: center;
+      padding: 32px 20px;
+      color: #9aa0a6;
+      font-size: 0.85rem;
+      border-top: 1px solid #e8eaed;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      .apps-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Kazuki Apps</h1>
+    <p>日常生活をもっと便利にするAndroidアプリを開発しています</p>
+    <a href="https://play.google.com/store/apps/developer?id=Kazuki+Apps" class="developer-link" target="_blank" rel="noopener">
+      Google Play でアプリを見る
+    </a>
+  </header>
+
+  <main>
+    <h2 class="section-title">公開中のアプリ</h2>
+    <div class="apps-grid">
+
+      <div class="app-card">
+        <div class="app-icon">💊</div>
+        <div class="app-name">おくすりアラーム - 服薬リマインダー</div>
+        <div class="app-desc">薬の飲み忘れを防ぐ服薬管理アプリ。毎日のお薬をかんたんに記録・リマインドできます。</div>
+        <a href="https://play.google.com/store/apps/details?id=com.appdev.okusurialarm" class="play-btn" target="_blank" rel="noopener">Google Play で入手</a>
+      </div>
+
+      <div class="app-card">
+        <div class="app-icon">🐻</div>
+        <div class="app-name">もぐもぐ - 食材・賞味期限管理</div>
+        <div class="app-desc">冷蔵庫の食材と賞味期限を管理するアプリ。食品ロス削減をサポートします。</div>
+        <a href="https://play.google.com/store/apps/details?id=com.kazuki.mogumogu" class="play-btn" target="_blank" rel="noopener">Google Play で入手</a>
+      </div>
+
+      <div class="app-card">
+        <div class="app-icon">🔢</div>
+        <div class="app-name">カウントくん - タリーカウンター</div>
+        <div class="app-desc">ボタンを押すだけで数をカウントするシンプルなタリーカウンターアプリ。</div>
+        <a href="https://play.google.com/store/apps/details?id=com.kazukidev.countly" class="play-btn" target="_blank" rel="noopener">Google Play で入手</a>
+      </div>
+
+      <div class="app-card">
+        <div class="app-icon">💰</div>
+        <div class="app-name">サブスクトラッカー - 定額サービス管理・解約リマインダー</div>
+        <div class="app-desc">サブスクリプションの月額費用を一覧管理。解約忘れを防ぐリマインダー機能付き。</div>
+        <a href="https://play.google.com/store/apps/details?id=com.appdev.subsctracker" class="play-btn" target="_blank" rel="noopener">Google Play で入手</a>
+      </div>
+
+      <div class="app-card">
+        <div class="app-icon">✅</div>
+        <div class="app-name">チェックリスト - 持ち物・忘れ物管理アプリ</div>
+        <div class="app-desc">お出かけ前の持ち物チェックに最適。カスタムチェックリストで忘れ物をゼロに。</div>
+        <a href="https://play.google.com/store/apps/details?id=com.kazukiapps.my_checklist_app" class="play-btn" target="_blank" rel="noopener">Google Play で入手</a>
+      </div>
+
+      <div class="app-card">
+        <div class="app-icon">🛍️</div>
+        <div class="app-name">フリマ利益計算ツール - 送料・手取り額を自動計算</div>
+        <div class="app-desc">メルカリ・ラクマなどの利益を自動計算。送料込みの手取り額が一目でわかります。</div>
+        <a href="https://play.google.com/store/apps/details?id=com.kazumedia.fleamarketcalculator" class="play-btn" target="_blank" rel="noopener">Google Play で入手</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Kazuki Apps. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
